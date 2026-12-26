@@ -1,0 +1,6 @@
+== 108_x1_lsd: 195 fails / 80000; faults relevant to the Z memory 88%; share of output weight that is irrelevant 41%; library faults irrelevant 0.0%; budgets 1x 2x 5x 1% 2% 5%
+  LG (ties: weight)    49.2%  65.6%  79.5%  77.4%  87.2%  88.7%   LG minus this [+0,+0] [+0,+0] [+0,+0] [+0,+0] [+0,+0] [+0,+0]
+  LG (ties: Z-weight)  49.2%  65.6%  79.5%  77.4%  87.7%  88.7%   LG minus this [+0,+0] [+0,+0] [+0,+0] [+0,+0] [-2,+0] [+0,+0]
+  weight               37.9%  48.2%  70.8%  66.7%  78.5%  89.7%   LG minus this [+1,+22] [+8,+27] [+1,+16] [+2,+19] [+2,+15] [-6,+4]
+  Z-weight             46.7%  61.0%  80.0%  75.9%  88.7%  92.3%   LG minus this [-7,+13] [-5,+14] [-8,+7] [-6,+9] [-7,+4] [-9,+1]
+  dH                   34.4%  50.8%  69.2%  66.2%  80.0%  88.2%   LG minus this [+5,+25] [+5,+25] [+2,+18] [+3,+20] [+1,+14] [-5,+6]

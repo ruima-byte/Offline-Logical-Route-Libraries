@@ -1,0 +1,10 @@
+# 108_x1_lsd: N=80000 base fails=195 (0.244%)
+# tau  patched  fixed  broken  fails_after  rate_after
+  -10       2      0       0      195    0.2437%
+   -5       5      3       0      192    0.2400%
+   -2       5      3       0      192    0.2400%
+    0       6      3       0      192    0.2400%
+    2      18      4       2      193    0.2413%
+    5      32      5       5      195    0.2437%
+# failures with LG<0 whose patch lands in the wrong class (multi-obs): 3
+# 5s

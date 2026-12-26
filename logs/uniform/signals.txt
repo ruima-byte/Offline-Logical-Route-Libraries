@@ -1,0 +1,32 @@
+== u72_p001: 211 fails of 2000000; each sampled success stands for 20.0 shots. class changed among best-of-1..5: fails 13.7%, successes 0.00% (flags 0.01% of shots)
+  LG                          1x:  43.1%  2x:  55.5%  5x:  62.1%  1% of shots:  78.7%
+  weight                      1x:   3.3%  2x:   3.3%  5x:   5.7%  1% of shots:  26.5%
+  iterations                  1x:  10.9%  2x:  13.7%  5x:  19.9%  1% of shots:  43.1%
+  iterations to 1st solution  1x:  10.9%  2x:  13.7%  5x:  19.9%  1% of shots:  47.9%
+  class changed               1x:  14.2%  2x:  14.7%  5x:  16.6%  1% of shots:  34.6%
+  weight drop first->best     1x:   0.0%  2x:   0.5%  5x:   1.4%  1% of shots:   2.8%
+  class changed, then LG      1x:  27.0%  2x:  64.0%  5x:  70.1%  1% of shots:  82.5%
+== u72_p002: 566 fails of 400000; each sampled success stands for 6.7 shots. class changed among best-of-1..5: fails 19.3%, successes 0.06% (flags 0.08% of shots)
+  LG                          1x:  35.9%  2x:  42.8%  5x:  51.8%  1% of shots:  54.8%
+  weight                      1x:   6.0%  2x:   9.4%  5x:  16.3%  1% of shots:  18.2%
+  iterations                  1x:  15.0%  2x:  21.0%  5x:  33.4%  1% of shots:  35.7%
+  iterations to 1st solution  1x:  17.3%  2x:  22.6%  5x:  31.1%  1% of shots:  35.0%
+  class changed               1x:  20.8%  2x:  23.7%  5x:  28.8%  1% of shots:  31.3%
+  weight drop first->best     1x:   0.7%  2x:   0.9%  5x:   0.9%  1% of shots:   1.2%
+  class changed, then LG      1x:  39.9%  2x:  55.5%  5x:  62.9%  1% of shots:  65.5%
+== u144_p004: 207 fails of 199882; each sampled success stands for 33.3 shots. class changed among best-of-1..5: fails 28.5%, successes 0.22% (flags 0.25% of shots)
+  LG                          1x:   1.0%  2x:   1.9%  5x:   3.4%  1% of shots:   5.3%
+  weight                      1x:   4.8%  2x:  10.1%  5x:  15.0%  1% of shots:  22.2%
+  iterations                  1x:  28.0%  2x:  34.8%  5x:  48.8%  1% of shots:  56.5%
+  iterations to 1st solution  1x:  24.2%  2x:  28.0%  5x:  39.1%  1% of shots:  48.8%
+  class changed               1x:  11.6%  2x:  23.7%  5x:  36.2%  1% of shots:  44.4%
+  weight drop first->best     1x:   1.0%  2x:   1.0%  5x:   1.9%  1% of shots:   3.9%
+  class changed, then LG      1x:  16.9%  2x:  22.2%  5x:  30.9%  1% of shots:  31.4%
+== 72_x1_relay: 155 fails of 210000; each sampled success stands for 26.2 shots. class changed among best-of-1..5: fails 16.1%, successes 0.00% (flags 0.01% of shots)
+  LG                          1x:  32.3%  2x:  51.6%  5x:  54.8%  1% of shots:  61.3%
+  weight                      1x:   3.9%  2x:   5.2%  5x:  10.3%  1% of shots:  14.2%
+  iterations                  1x:   1.9%  2x:   1.9%  5x:   5.8%  1% of shots:   9.0%
+  iterations to 1st solution  1x:   0.6%  2x:   1.3%  5x:   3.9%  1% of shots:   6.5%
+  class changed               1x:  16.8%  2x:  16.8%  5x:  20.0%  1% of shots:  23.9%
+  weight drop first->best     1x:   0.0%  2x:   0.0%  5x:   0.0%  1% of shots:   1.9%
+  class changed, then LG      1x:  41.9%  2x:  61.3%  5x:  63.9%  1% of shots:  69.0%

@@ -1,0 +1,5 @@
+=== 108_x1_lsd: N=80000 base fails=195 (0.2437%); Relay ran on 10956 shots, invalid 2, 607s
+Relay on all: 1 of the base failures remain + HT 0 new failures (0 seen in the 2% sample)
+escalate 1%:  LG 45 left (-77%)  weight 66 left (-66%) [vs LG +5,+37]  d_H 67 left (-66%) [vs LG +5,+38]  cluster 131 left (-33%) [vs LG +66,+108]  | LG gate: fixed 150, broken 0
+escalate 2%:  LG 26 left (-87%)  weight 43 left (-78%) [vs LG +4,+30]  d_H 40 left (-79%) [vs LG +1,+26]  cluster 88 left (-55%) [vs LG +45,+80]  | LG gate: fixed 169, broken 0
+escalate 5%:  LG 23 left (-88%)  weight 21 left (-89%) [vs LG -13,+8]  d_H 24 left (-88%) [vs LG -10,+12]  cluster 44 left (-77%) [vs LG +9,+35]  | LG gate: fixed 172, broken 0

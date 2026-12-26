@@ -1,0 +1,8 @@
+confirm SI1000 400000 342 1x 2x 5x 1% 5%
+  LG        46.2%  46.5%  51.8%  57.3%  79.2%   LG minus this [+0,+0] [+0,+0] [+0,+0] [+0,+0] [+0,+0]
+  iterations  1.2%   1.8%   5.0%   9.6%  22.5%   LG minus this [+39,+51] [+39,+50] [+41,+53] [+42,+54] [+50,+63]
+  weight     3.5%   4.1%   8.2%  12.6%  33.6%   LG minus this [+37,+49] [+37,+49] [+37,+50] [+38,+51] [+39,+53]
+  union     29.2%  47.4%  48.8%  56.4%  74.3%   LG minus this [+13,+21] [-2,+0] [+1,+5] [-2,+4] [+1,+9]
+  Z-weight   2.9%   4.4%   6.7%  13.7%  36.3%   LG minus this [+37,+49] [+36,+48] [+39,+51] [+37,+50] [+36,+50]
+  re-decode Z-weight 2x: not re-decoded before 66; net fixed 8 (others can only be broken)
+  re-decode Z-weight 1%: not re-decoded before 1849; net fixed 27 (others can only be broken)

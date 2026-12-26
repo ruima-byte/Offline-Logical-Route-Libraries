@@ -1,0 +1,4 @@
+calibration 210000 shots 155 failures; test 400000 shots 342 failures
+target 0.148%: discard 0.149% catch 46.5% | LG<=tau only: discard 0.257% catch 47.1%
+target 1.000%: discard 0.995% catch 57.0% | LG<=tau only: discard 1.290% catch 59.6%
+target 5.000%: discard 4.909% catch 79.2% | LG<=tau only: discard 5.001% catch 79.2%

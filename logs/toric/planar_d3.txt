@@ -1,0 +1,9 @@
+=== planar d=3 p=0.004: qubits 25, columns 97, detectors 24; test N=50000 fails=711 (1.422%); training fails 514 at 2p, 514 cores (301 distinct, length median 4); 105 shifts; 0s
+weight   1%: 11.4% [9%,14%]  5%: 41.5% [38%,45%]
+exact    1%: 28.7% [25%,32%]  5%: 75.8% [72%,79%]
+k=   3 (3 distinct) routes     14  1%: 10.1% [8%,13%]  5%: 30.7% [27%,34%]  0.1 us | LG=gap: riskiest 1% 6%, fails 7%
+k=  10 (10 distinct) routes     59  1%: 20.3% [17%,23%]  5%: 38.7% [35%,42%]  0.0 us | LG=gap: riskiest 1% 32%, fails 24%
+k=  30 (30 distinct) routes    160  1%: 28.4% [25%,32%]  5%: 63.7% [60%,67%]  0.0 us | LG=gap: riskiest 1% 92%, fails 73%
+k= 100 (84 distinct) routes    260  1%: 28.4% [25%,32%]  5%: 66.8% [63%,70%]  0.0 us | LG=gap: riskiest 1% 92%, fails 80%
+k= 300 (197 distinct) routes    508  1%: 29.0% [26%,32%]  5%: 72.2% [69%,75%]  0.1 us | LG=gap: riskiest 1% 95%, fails 90%
+1s

@@ -1,0 +1,9 @@
+numpy
+scipy
+stim==1.16.0
+ldpc==2.4.1
+relay-bp==0.3.0
+matplotlib
+# only for exact_gap.py / surface.py, toric.py
+pyscipopt
+pymatching==2.4.0

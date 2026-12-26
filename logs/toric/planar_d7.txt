@@ -1,0 +1,2 @@
+=== planar d=7 p=0.004: qubits 169, columns 1681, detectors 336; test N=200000 fails=794 (0.397%); training fails 3175 at 2p, 3000 cores (3000 distinct, length median 13); 2145 shifts; 122s
+weight   1%: 9.1% [7%,11%]  5%: 30.0% [27%,33%]

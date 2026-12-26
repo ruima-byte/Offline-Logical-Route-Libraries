@@ -1,0 +1,7 @@
+120 shots, 118 optimal, 69 failures
+true tie: 70 shots, 26 fail (37%); optimum of another class is the true class in 20 failures
+gap<0: 50 shots, 43 fail (86%); optimum of another class is the true class in 37 failures
+gap<0, >=-1: 5 shots, 4 fail (80%); optimum of another class is the true class in 4 failures
+gap<-1: 45 shots, 39 fail (87%); optimum of another class is the true class in 33 failures
+gap<0: formula 1/(1+e^-|gap|) predicts the other class right in 45.5 of 50; observed 37
+median gap of negative failures -5.000265700583071

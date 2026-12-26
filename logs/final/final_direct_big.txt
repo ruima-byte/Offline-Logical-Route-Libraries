@@ -1,0 +1,14 @@
+== 108_x1_lsd  N=80000 fails=195
+  gate 5% vs AR b=1.005: cascade abort 0.487% / left 22 ; AR abort 0.440% / left 43 | Δabort(casc−AR) +0.048 [-0.209,+0.255]  Δleft(AR−casc) +21 [+8,+34]
+  gate 5% vs AR b=1.025: cascade abort 0.487% / left 22 ; AR abort 0.609% / left 8 | Δabort(casc−AR) -0.121 [-0.433,+0.160]  Δleft(AR−casc) -14 [-24,-5]
+  gate 5% vs AR b=1.1: cascade abort 0.487% / left 22 ; AR abort 1.055% / left 1 | Δabort(casc−AR) -0.568 [-1.043,-0.148]  Δleft(AR−casc) -21 [-31,-13]
+  gate 10% vs AR b=1.005: cascade abort 0.632% / left 11 ; AR abort 0.440% / left 43 | Δabort(casc−AR) +0.193 [-0.056,+0.399]  Δleft(AR−casc) +32 [+19,+45]
+  gate 10% vs AR b=1.025: cascade abort 0.632% / left 11 ; AR abort 0.609% / left 8 | Δabort(casc−AR) +0.024 [-0.280,+0.304]  Δleft(AR−casc) -3 [-11,+5]
+  gate 10% vs AR b=1.1: cascade abort 0.632% / left 11 ; AR abort 1.055% / left 1 | Δabort(casc−AR) -0.422 [-0.894,-0.004]  Δleft(AR−casc) -10 [-17,-4]
+== 144_x1_lsd  N=120000 fails=148
+  gate 5% vs AR b=1.005: cascade abort 0.343% / left 11 ; AR abort 0.172% / left 41 | Δabort(casc−AR) +0.171 [+0.040,+0.267]  Δleft(AR−casc) +30 [+17,+43]
+  gate 5% vs AR b=1.025: cascade abort 0.343% / left 11 ; AR abort 0.237% / left 13 | Δabort(casc−AR) +0.106 [-0.059,+0.228]  Δleft(AR−casc) +2 [-6,+10]
+  gate 5% vs AR b=1.1: cascade abort 0.343% / left 11 ; AR abort 0.997% / left 2 | Δabort(casc−AR) -0.653 [-1.061,-0.278]  Δleft(AR−casc) -9 [-16,-4]
+  gate 10% vs AR b=1.005: cascade abort 0.438% / left 10 ; AR abort 0.172% / left 41 | Δabort(casc−AR) +0.266 [+0.134,+0.366]  Δleft(AR−casc) +31 [+19,+44]
+  gate 10% vs AR b=1.025: cascade abort 0.438% / left 10 ; AR abort 0.237% / left 13 | Δabort(casc−AR) +0.201 [+0.039,+0.323]  Δleft(AR−casc) +3 [-5,+10]
+  gate 10% vs AR b=1.1: cascade abort 0.438% / left 10 ; AR abort 0.997% / left 2 | Δabort(casc−AR) -0.558 [-0.960,-0.190]  Δleft(AR−casc) -8 [-14,-3]

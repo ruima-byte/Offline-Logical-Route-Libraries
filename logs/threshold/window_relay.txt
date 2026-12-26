@@ -1,0 +1,2 @@
+relay tau 9.91 LG < tau: flags 0.34%, catches 40.1%, before the last window 53%
+relay tau 9.91 LG <= tau: flags 1.39%, catches 49.2%, before the last window 43%

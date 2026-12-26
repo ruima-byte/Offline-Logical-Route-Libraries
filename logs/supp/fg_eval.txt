@@ -1,0 +1,12 @@
+== 72_x1_lsd: fails 785, random successes 1164, FG 1.9 s/shot (loaded), no valid forced solution 0.0%
+  FG    1%: 43.9% [31%,53%]  2%: 65.7% [56%,76%]  5%: 88.0% [84%,91%]
+  LG    1%: 54.8% (minus FG [+1,+24])  2%: 70.1% (minus FG [-7,+15])  5%: 73.8% (minus FG [-19,-9])
+  weight1%: 36.8% (minus FG [-16,+6])  2%: 55.4% (minus FG [-22,+1])  5%: 75.7% (minus FG [-16,-8])
+== 108_x1_lsd: fails 195, random successes 1565, FG 12.8 s/shot (loaded), no valid forced solution 0.0%
+  FG    1%: 92.3% [88%,96%]  2%: 94.4% [91%,98%]  5%: 97.4% [95%,99%]
+  LG    1%: 77.4% (minus FG [-22,-8])  2%: 87.2% (minus FG [-13,-2])  5%: 88.7% (minus FG [-14,-4])
+  weight1%: 66.7% (minus FG [-33,-18])  2%: 78.5% (minus FG [-23,-10])  5%: 89.7% (minus FG [-13,-3])
+== 144_x1_lsd: fails 148, random successes 2346, FG 38.2 s/shot (loaded), no valid forced solution 0.0%
+  FG    1%: 93.2% [88%,97%]  2%: 95.9% [92%,99%]  5%: 97.3% [95%,100%]
+  LG    1%: 81.1% (minus FG [-19,-5])  2%: 88.5% (minus FG [-13,-1])  5%: 93.9% (minus FG [-8,+1])
+  weight1%: 62.2% (minus FG [-39,-22])  2%: 75.0% (minus FG [-28,-14])  5%: 85.8% (minus FG [-17,-6])

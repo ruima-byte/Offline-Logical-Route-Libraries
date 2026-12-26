@@ -1,0 +1,8 @@
+=== 72_x1_lsd: N=60000 fails=785; 12132 routes, mean length 8.4
+real library   1%:  54.8%  2%:  70.1%  5%:  73.8%
+    overlap 10/50/90%: failures 0.33/0.50/0.67  successes 0.00/0.17/0.33   AUC 0.954   LG<0: 261 shots, 230 fails
+weight only    1%:  36.8%  2%:  55.4%  5%:  75.7%
+degree   seed0  1%:  18.3% (real-fake [+32,+40])  2%:  28.5% (real-fake [+38,+46])  5%:  43.9% (real-fake [+26,+34])  | 12132 sets, mean length 8.4
+    overlap 10/50/90%: failures 0.23/0.32/0.41  successes 0.14/0.18/0.30   AUC 0.874   LG<0: 16 shots, 11 fails
+degree   seed1  1%:  18.9% (real-fake [+31,+40])  2%:  28.8% (real-fake [+37,+45])  5%:  49.2% (real-fake [+20,+29])  | 12132 sets, mean length 8.4
+degree   seed2  1%:  15.4% (real-fake [+35,+43])  2%:  25.2% (real-fake [+41,+49])  5%:  45.6% (real-fake [+24,+32])  | 12132 sets, mean length 8.4

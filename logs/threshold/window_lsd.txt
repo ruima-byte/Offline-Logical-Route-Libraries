@@ -1,0 +1,2 @@
+lsd tau 9.94 LG < tau: flags 9.09%, catches 76.0%, before the last window 82%
+lsd tau 9.94 LG <= tau: flags 9.61%, catches 76.1%, before the last window 82%

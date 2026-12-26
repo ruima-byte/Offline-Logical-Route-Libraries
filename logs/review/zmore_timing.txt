@@ -1,0 +1,4 @@
+LG 2x  stop5 mean 33 ms, stop50 mean 278 ms, max 755
+LG 1%  stop5 mean 32 ms, stop50 mean 257 ms, max 557
+all    stop5 mean 24 ms, stop50 mean 205 ms, max 657
+mean overhead of re-decoding: 2x budget 2.0%, 1% budget 10.7%

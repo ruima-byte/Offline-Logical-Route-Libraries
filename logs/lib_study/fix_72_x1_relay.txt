@@ -1,0 +1,10 @@
+# 72_x1_relay: N=210000 base fails=155 (0.074%)
+# tau  patched  fixed  broken  fails_after  rate_after
+  -10       0      0       0      155    0.0738%
+   -5       0      0       0      155    0.0738%
+   -2       0      0       0      155    0.0738%
+    0      18     11       5      149    0.0710%
+    2     139     63      61      153    0.0729%
+    5     140     63      62      154    0.0733%
+# failures with LG<0 whose patch lands in the wrong class (multi-obs): 2
+# 11s

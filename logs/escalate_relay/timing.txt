@@ -1,0 +1,6 @@
+72_x1_lsd gate 5%: BP-LSD mean 35.6 ms p99 127 | Relay mean 35.1 ms p99 100
+72_x1_lsd rest: BP-LSD mean 20.5 ms p99 69 | Relay mean 27.6 ms p99 66
+108_x1_lsd gate 5%: BP-LSD mean 112.9 ms p99 410 | Relay mean 137.3 ms p99 376
+108_x1_lsd rest: BP-LSD mean 63.2 ms p99 242 | Relay mean 93.9 ms p99 325
+144_x1_lsd gate 5%: BP-LSD mean 249.8 ms p99 1453 | Relay mean 291.0 ms p99 813
+144_x1_lsd rest: BP-LSD mean 171.3 ms p99 998 | Relay mean 252.0 ms p99 917

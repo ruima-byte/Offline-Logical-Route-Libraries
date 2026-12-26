@@ -1,0 +1,25 @@
+== U_shots circuits/gnn_BB72_p002.stim: 400000 shots, not converged 0 (fail 0); converged 400000, fails 559 (0.1398%); re-decoded 10410 in 61s; all fails re-decoded: repaired 131
+  2x LG         caught  39.5%   fixed 33 broken 9 net 24 [+11.0,+37.0] -> 535 left
+  2x iterations caught  22.9%   fixed 50 broken 20 net 30 [+14.0,+46.0] -> 529 left
+  2x weight     caught  10.2%   fixed 24 broken 6 net 18 [+8.0,+29.0] -> 541 left
+  2x union      caught  45.4%   fixed 61 broken 21 net 40 [+23.0,+58.0] -> 519 left
+     LG - weight: caught [+24.0,+35.1] pts, net [-10.0,+22.0]
+     LG - iterations: caught [+10.6,+22.7] pts, net [-25.0,+14.0]
+     union - LG: caught [+2.5,+9.1] pts, net [+2.0,+30.0]
+     union - iterations: caught [+17.5,+27.7] pts, net [-3.0,+23.0]
+  5x LG         caught  48.8%   fixed 50 broken 18 net 32 [+15.0,+49.0] -> 527 left
+  5x iterations caught  31.3%   fixed 62 broken 30 net 32 [+14.0,+51.0] -> 527 left
+  5x weight     caught  16.1%   fixed 39 broken 13 net 26 [+12.0,+40.0] -> 533 left
+  5x union      caught  61.4%   fixed 80 broken 30 net 50 [+30.0,+71.0] -> 509 left
+     LG - weight: caught [+26.8,+38.6] pts, net [-11.0,+23.0]
+     LG - iterations: caught [+11.3,+24.0] pts, net [-20.0,+21.0]
+     union - LG: caught [+8.6,+16.3] pts, net [+3.0,+33.0]
+     union - iterations: caught [+25.2,+35.4] pts, net [+5.0,+32.0]
+  1% LG         caught  52.1%   fixed 53 broken 24 net 29 [+12.0,+47.0] -> 530 left
+  1% iterations caught  36.3%   fixed 67 broken 33 net 34 [+15.0,+54.0] -> 525 left
+  1% weight     caught  19.3%   fixed 44 broken 15 net 29 [+14.0,+45.0] -> 530 left
+  1% union      caught  66.0%   fixed 86 broken 37 net 49 [+28.0,+71.0] -> 510 left
+     LG - weight: caught [+26.8,+38.6] pts, net [-18.0,+18.0]
+     LG - iterations: caught [+9.5,+22.2] pts, net [-25.0,+15.0]
+     union - LG: caught [+10.2,+17.9] pts, net [+5.0,+35.0]
+     union - iterations: caught [+24.7,+35.1] pts, net [+3.0,+28.0]

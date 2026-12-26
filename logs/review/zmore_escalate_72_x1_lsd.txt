@@ -1,0 +1,4 @@
+72_x1_lsd fails 785 extra re-decoded 628 11s; left at 1/2/5%
+  LG        395 / 279 / 259  LG removes more by [+0,+0] [+0,+0] [+0,+0]
+  weight    499 / 356 / 205  LG removes more by [+63,+145] [+39,+115] [-88,-20]
+  Z-weight  433 / 295 / 169  LG removes more by [+0,+77] [-20,+52] [-124,-58]

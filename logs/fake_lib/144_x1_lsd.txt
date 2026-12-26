@@ -1,0 +1,19 @@
+=== 144_x1_lsd: N=120000 fails=148; 15480 routes, mean length 12.9
+real library   1%:  81.1%  2%:  88.5%  5%:  93.9%
+    overlap 10/50/90%: failures 0.25/0.33/0.42  successes 0.09/0.16/0.19   AUC 0.980   LG<0: 3 shots, 3 fails
+weight only    1%:  62.2%  2%:  75.0%  5%:  85.8%
+uniform  seed0  1%:   2.7% (real-fake [+71,+85])  2%:   3.4% (real-fake [+79,+91])  5%:   8.1% (real-fake [+80,+91])  | 15480 sets, mean length 12.9
+    overlap 10/50/90%: failures 0.06/0.08/0.11  successes 0.06/0.07/0.11   AUC 0.656   LG<0: 0 shots, 0 fails
+uniform  seed1  1%:   2.0% (real-fake [+72,+85])  2%:   4.7% (real-fake [+77,+90])  5%:  10.1% (real-fake [+77,+90])  | 15480 sets, mean length 12.9
+uniform  seed2  1%:   4.1% (real-fake [+70,+84])  2%:   4.7% (real-fake [+77,+90])  5%:   8.8% (real-fake [+79,+91])  | 15480 sets, mean length 12.9
+degree   seed0  1%:  12.8% (real-fake [+60,+76])  2%:  19.6% (real-fake [+62,+76])  5%:  34.5% (real-fake [+52,+68])  | 15480 sets, mean length 12.9
+    overlap 10/50/90%: failures 0.15/0.19/0.24  successes 0.09/0.10/0.19   AUC 0.849   LG<0: 0 shots, 0 fails
+degree   seed1  1%:  10.1% (real-fake [+63,+78])  2%:  18.2% (real-fake [+62,+78])  5%:  35.1% (real-fake [+51,+67])  | 15480 sets, mean length 12.9
+degree   seed2  1%:   6.8% (real-fake [+67,+81])  2%:  13.5% (real-fake [+67,+82])  5%:  35.8% (real-fake [+50,+66])  | 15480 sets, mean length 12.9
+local    seed0  1%:   5.4% (real-fake [+68,+83])  2%:  11.5% (real-fake [+70,+84])  5%:  18.9% (real-fake [+68,+82])  | 15480 sets, mean length 12.9
+    overlap 10/50/90%: failures 0.06/0.08/0.15  successes 0.06/0.08/0.11   AUC 0.684   LG<0: 0 shots, 0 fails
+local    seed1  1%:   6.1% (real-fake [+68,+82])  2%:  12.8% (real-fake [+68,+82])  5%:  21.6% (real-fake [+65,+80])  | 15480 sets, mean length 12.9
+local    seed2  1%:   4.7% (real-fake [+69,+83])  2%:   8.8% (real-fake [+73,+86])  5%:  17.6% (real-fake [+69,+83])  | 15480 sets, mean length 12.9
+trivial  seed0  1%:  33.8% (real-fake [+39,+56])  2%:  35.8% (real-fake [+44,+61])  5%:  54.7% (real-fake [+31,+47])  | 15480 sets, mean length 17.7
+    overlap 10/50/90%: failures 0.20/0.29/0.34  successes 0.11/0.19/0.21   AUC 0.928   LG<0: 3 shots, 0 fails
+trivial  seed1  1%:  33.8% (real-fake [+39,+56])  2%:  35.8% (real-fake [+44,+61])  5%:  54.7% (real-fake [+31,+47])  | 15480 sets, mean length 17.7

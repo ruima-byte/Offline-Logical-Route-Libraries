@@ -1,0 +1,6 @@
+=== toric d=7 p=0.004: qubits 196, columns 2156, detectors 392; test N=200000 fails=485 (0.242%); training fails 3107 at 2p, 3000 cores (2999 distinct, length median 16); 735 shifts; 162s
+weight   1%: 9.5% [7%,12%]  5%: 32.6% [28%,37%]
+k=   3 (3 distinct) routes    784  1%: 17.3% [14%,21%]  5%: 26.4% [23%,30%]  4.0 us
+k=  10 (10 distinct) routes   2254  1%: 17.3% [14%,21%]  5%: 26.4% [23%,30%]  8.2 us
+k=  30 (30 distinct) routes   6811  1%: 10.9% [8%,14%]  5%: 35.3% [31%,39%]  23.6 us
+k= 100 (100 distinct) routes  23282  1%: 23.9% [21%,28%]  5%: 43.7% [40%,48%]  46.7 us

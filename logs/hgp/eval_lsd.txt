@@ -1,0 +1,8 @@
+== HGP [[225,9,6]] lsd: 200000 shots, not converged 0 (fail 0); converged 200000, fails 1099 (0.5495%); budgets 1x 2x 5x 1% 5%
+  weight           25.3%  34.7%  51.8%  33.7%  64.3%
+  LG k=30          40.6%  51.0%  63.4%  50.2%  66.6%  base 29 (len min 6 median 6) -> 110 routes, 0.05 us
+  LG k=100         56.2%  67.2%  79.1%  62.9%  86.4%  base 96 (len min 6 median 6) -> 322 routes, 0.07 us
+  LG k=300         71.4%  77.6%  88.3%  75.8%  94.8%  base 252 (len min 6 median 6) -> 733 routes, 0.11 us
+  LG k=all         76.4%  81.4%  90.3%  80.9%  95.5%  base 446 (len min 6 median 6) -> 1238 routes, 0.15 us
+  LG k=all - weight: [+47.5,+54.6] [+43.1,+50.3] [+35.2,+41.9] [+43.7,+50.8] [+28.2,+34.2]
+  LG<0: 562 shots 486 fails; LG=0: 242 shots 193 fails

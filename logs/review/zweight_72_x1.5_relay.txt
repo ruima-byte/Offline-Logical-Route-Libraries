@@ -1,0 +1,6 @@
+== 72_x1.5_relay: 232 fails / 60000; faults relevant to the Z memory 89%; share of output weight that is irrelevant 31%; library faults irrelevant 0.0%; budgets 1x 2x 5x 1% 2% 5%
+  LG (ties: weight)    35.3%  38.4%  47.8%  40.5%  48.7%  54.3%   LG minus this [+0,+0] [+0,+0] [+0,+0] [+0,+0] [+0,+0] [+0,+0]
+  LG (ties: Z-weight)  36.2%  37.9%  48.3%  41.4%  48.7%  54.7%   LG minus this [-2,+0] [-1,+2] [-3,+2] [-3,+1] [-2,+2] [-1,+0]
+  weight                6.9%   9.9%  18.1%  13.4%  18.5%  29.3%   LG minus this [+22,+35] [+21,+36] [+22,+38] [+19,+34] [+22,+39] [+16,+34]
+  Z-weight              6.0%   8.6%  16.8%   9.9%  17.7%  32.8%   LG minus this [+22,+36] [+22,+37] [+22,+40] [+23,+38] [+22,+40] [+12,+31]
+  iterations            5.6%   8.6%  15.1%  10.3%  15.1%  24.1%   LG minus this [+23,+37] [+22,+37] [+24,+41] [+23,+38] [+25,+42] [+21,+39]

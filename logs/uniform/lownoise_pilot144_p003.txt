@@ -1,0 +1,9 @@
+== circuits/gnn_BB144p003_x1.stim: 60000 shots, not converged 6 (fail 6); converged 59994, fails 8 (0.0133%); budgets 1x 2x 5x of failures, 1% of shots
+  weight                0.0%   12.5%   12.5%   25.0%
+  iterations           12.5%   12.5%   25.0%   62.5%
+  small learned         0.0%    0.0%    0.0%   12.5%   (4320 routes, 1 us)
+  big learned           0.0%    0.0%    0.0%   12.5%   (153756 routes, 54 us)
+  enumerated           12.5%   12.5%   12.5%   37.5%   (169932 routes, 25 us)
+  MAIN enum+learned    12.5%   12.5%   12.5%   25.0%   (320124 routes, 96 us)
+  MAIN minus weight: [+0,+38]  [-38,+38]  [-38,+38]  [-50,+50]
+  MAIN minus iterations: [-38,+38]  [-38,+38]  [-38,+0]  [-75,+12]

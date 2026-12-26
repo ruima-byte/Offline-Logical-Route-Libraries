@@ -1,0 +1,20 @@
+=== d=5 p=0.004 N=300000 fails=2148 (0.716%); columns 301; training 215000 shots at 0.008: 10194 fails, 10000 cores (7157 distinct), length median 6; 347 shifts; 93s
+exact gap        catch 0.1%:  6.5% 1.0%: 49.3% 5.0%: 87.1%
+solution weight  catch 0.1%:  2.1% 1.0%: 12.5% 5.0%: 38.2%
+k=  10 routes     71  catch 0.1%:  2.1% 1.0%:  8.3% 5.0%: 34.1% | LG=gap: all 0.4%, riskiest 1% 0.5%, fails 0.3% | median LG-gap: all 7.07, riskiest 1% 15.78 | query 0.1 us
+k=  30 routes    238  catch 0.1%:  3.9% 1.0%: 15.1% 5.0%: 47.9% | LG=gap: all 37.1%, riskiest 1% 4.1%, fails 8.0% | median LG-gap: all 0.77, riskiest 1% 7.07 | query 0.8 us
+k= 100 routes    770  catch 0.1%:  6.2% 1.0%: 20.6% 5.0%: 56.6% | LG=gap: all 60.3%, riskiest 1% 12.2%, fails 22.2% | median LG-gap: all 0.00, riskiest 1% 4.31 | query 0.1 us
+k= 300 routes   2005  catch 0.1%:  6.8% 1.0%: 31.1% 5.0%: 63.7% | LG=gap: all 71.9%, riskiest 1% 27.6%, fails 36.0% | median LG-gap: all 0.00, riskiest 1% 3.26 | query 0.3 us
+k=1000 routes   5431  catch 0.1%:  6.7% 1.0%: 40.2% 5.0%: 72.7% | LG=gap: all 82.8%, riskiest 1% 49.3%, fails 57.0% | median LG-gap: all 0.00, riskiest 1% 0.12 | query 5.0 us
+k=3000 routes  12511  catch 0.1%:  6.8% 1.0%: 43.8% 5.0%: 77.9% | LG=gap: all 89.9%, riskiest 1% 67.6%, fails 71.3% | median LG-gap: all 0.00, riskiest 1% 0.00 | query 17.9 us
+k=10000 routes  30878  catch 0.1%:  6.9% 1.0%: 46.2% 5.0%: 82.6% | LG=gap: all 94.6%, riskiest 1% 80.0%, fails 81.9% | median LG-gap: all 0.00, riskiest 1% 0.00 | query 31.8 us
+bin        exact: fails/shots       LG: fails/shots      1/(1+e^mid)
+[-0,1)    806/2016   =0.3998     679/1695   =0.4006   0.3775
+[1,2)    464/2219   =0.2091     416/1870   =0.2225   0.1824
+[2,4)    553/9262   =0.0597     578/8492   =0.0681   0.0474
+[4,6)    267/18077  =0.0148     342/17253  =0.0198   0.0067
+[6,8)     37/18634  =0.0020      93/18228  =0.0051   0.0009
+[8,10)     15/30024  =0.0005      33/30550  =0.0011   0.0001
+[10,15)      6/142021 =0.0000       7/143194 =0.0000   0.0000
+[15,99)      0/77747  =0.0000       0/78718  =0.0000   0.0000
+123s

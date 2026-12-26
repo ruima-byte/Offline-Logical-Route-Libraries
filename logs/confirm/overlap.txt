@@ -1,0 +1,4 @@
+S 2x: both 0.3% only LG 46.2% only iter 1.5% neither 52.0%
+S 1%: both 4.4% only LG 52.9% only iter 5.3% neither 37.4%
+U 2x: both 4.5% only LG 35.1% only iter 18.4% neither 42.0%
+U 1%: both 14.5% only LG 37.6% only iter 21.8% neither 26.1%

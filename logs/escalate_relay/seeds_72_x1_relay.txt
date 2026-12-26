@@ -1,0 +1,21 @@
+== 72_x1_relay: 210000 shots, 155 fails; re-decoded 5918 shots, 2362s; mean ms per run (loaded): stop5 176, stop50 1423
+ best of base + 1 seeds: of all 155 fails, lighter solution found 53, repaired 26
+   library gap 2x: caught 81 fixed 8 broken 2 -> 149 left  5x: caught 85 fixed 9 broken 2 -> 148 left  1%: caught 96 fixed 10 broken 3 -> 148 left
+   iterations  2x: caught 3 fixed 1 broken 0 -> 154 left  5x: caught 9 fixed 3 broken 0 -> 152 left  1%: caught 13 fixed 4 broken 1 -> 152 left
+   weight      2x: caught 9 fixed 5 broken 1 -> 151 left  5x: caught 16 fixed 8 broken 1 -> 148 left  1%: caught 21 fixed 9 broken 2 -> 148 left
+   union       2x: caught 78 fixed 8 broken 2 -> 149 left  5x: caught 84 fixed 9 broken 2 -> 148 left  1%: caught 96 fixed 12 broken 3 -> 146 left
+ best of base + 3 seeds: of all 155 fails, lighter solution found 78, repaired 35
+   library gap 2x: caught 81 fixed 14 broken 2 -> 143 left  5x: caught 85 fixed 15 broken 3 -> 143 left  1%: caught 96 fixed 16 broken 5 -> 144 left
+   iterations  2x: caught 3 fixed 2 broken 0 -> 153 left  5x: caught 9 fixed 4 broken 1 -> 152 left  1%: caught 13 fixed 5 broken 2 -> 152 left
+   weight      2x: caught 9 fixed 6 broken 0 -> 149 left  5x: caught 16 fixed 9 broken 0 -> 146 left  1%: caught 21 fixed 10 broken 1 -> 146 left
+   union       2x: caught 78 fixed 14 broken 2 -> 143 left  5x: caught 84 fixed 16 broken 2 -> 141 left  1%: caught 96 fixed 19 broken 5 -> 141 left
+ best of base + 10 seeds: of all 155 fails, lighter solution found 103, repaired 54
+   library gap 2x: caught 81 fixed 23 broken 4 -> 136 left  5x: caught 85 fixed 25 broken 5 -> 135 left  1%: caught 96 fixed 28 broken 8 -> 135 left
+   iterations  2x: caught 3 fixed 2 broken 0 -> 153 left  5x: caught 9 fixed 6 broken 1 -> 150 left  1%: caught 13 fixed 7 broken 1 -> 149 left
+   weight      2x: caught 9 fixed 6 broken 0 -> 149 left  5x: caught 16 fixed 9 broken 0 -> 146 left  1%: caught 21 fixed 10 broken 0 -> 145 left
+   union       2x: caught 78 fixed 21 broken 4 -> 138 left  5x: caught 84 fixed 25 broken 4 -> 134 left  1%: caught 96 fixed 31 broken 7 -> 131 left
+ stop_nconv 50: of all 155 fails, lighter solution found 102, repaired 65
+   library gap 2x: caught 81 fixed 28 broken 7 -> 134 left  5x: caught 85 fixed 30 broken 7 -> 132 left  1%: caught 96 fixed 32 broken 9 -> 132 left
+   iterations  2x: caught 3 fixed 2 broken 0 -> 153 left  5x: caught 9 fixed 6 broken 1 -> 150 left  1%: caught 13 fixed 8 broken 1 -> 148 left
+   weight      2x: caught 9 fixed 6 broken 2 -> 151 left  5x: caught 16 fixed 11 broken 2 -> 146 left  1%: caught 21 fixed 13 broken 3 -> 145 left
+   union       2x: caught 78 fixed 27 broken 7 -> 135 left  5x: caught 84 fixed 30 broken 7 -> 132 left  1%: caught 96 fixed 36 broken 8 -> 127 left

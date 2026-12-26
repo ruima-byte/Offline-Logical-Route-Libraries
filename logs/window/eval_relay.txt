@@ -1,0 +1,9 @@
+== relay 24 rounds, window 6, commit 3: 100000 shots, syndrome not matched 50; matched 99950, fails 187 (0.187%); 15804 routes; streaming LG equals whole-block LG on every shot
+  per window: decode ms mean 46.9 p50 35.4 p99 203.1; query us mean 0.13 p99 0.39 (whole block 0.78)
+  budgets 1x 2x 5x 1% 5%
+  library gap        40.1%  40.1%  46.5%  47.1%  64.7%
+  weight              0.5%   0.5%   1.6%   1.6%  11.2%   gap minus this [+32,+47] [+32,+47] [+37,+52] [+38,+53] [+45,+62]
+  iterations sum      0.0%   1.6%   5.3%   5.3%  12.8%   gap minus this [+33,+47] [+31,+46] [+33,+50] [+33,+50] [+42,+61]
+  iterations max      0.0%   0.5%   2.1%   2.1%   9.6%   gap minus this [+33,+47] [+32,+47] [+37,+52] [+37,+52] [+46,+64]
+  union (gap, sum)   34.2%  40.1%  42.8%  43.3%  57.8%   gap minus this [+3,+10] [+0,+0] [+0,+7] [+0,+8] [+2,+13]
+  threshold at 2x budget (9.91): 92 caught failures cross it after 19.9 of 24 rounds received on average (median 24); 43% before the last window

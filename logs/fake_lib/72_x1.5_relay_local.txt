@@ -1,0 +1,8 @@
+=== 72_x1.5_relay: N=60000 fails=232; 1692 routes, mean length 8.4
+real library   1%:  40.5%  2%:  48.7%  5%:  54.3%
+    overlap 10/50/90%: failures 0.17/0.33/0.50  successes 0.17/0.17/0.26   AUC 0.862   LG<0: 15 shots, 10 fails
+weight only    1%:  13.4%  2%:  18.5%  5%:  29.3%
+local    seed0  1%:   4.7% (real-fake [+29,+43])  2%:   8.2% (real-fake [+33,+49])  5%:  11.6% (real-fake [+34,+51])  | 1692 sets, mean length 8.4
+    overlap 10/50/90%: failures 0.10/0.13/0.20  successes 0.09/0.12/0.18   AUC 0.644   LG<0: 0 shots, 0 fails
+local    seed1  1%:   4.3% (real-fake [+30,+44])  2%:   6.0% (real-fake [+36,+50])  5%:  12.9% (real-fake [+34,+50])  | 1692 sets, mean length 8.4
+local    seed2  1%:   4.7% (real-fake [+29,+43])  2%:   6.9% (real-fake [+35,+50])  5%:  12.1% (real-fake [+35,+50])  | 1692 sets, mean length 8.4

@@ -1,0 +1,4 @@
+best of base+10 seeds 2x library gap: net 19 [+9,+29] | iterations: net 2 [+0,+5] | weight: net 6 [+2,+11] | union: net 17 [+7,+27] | LG-weight [+3,+24] | LG-iter [+7,+28] | union-LG [-5,+0]
+best of base+10 seeds 1% library gap: net 20 [+8,+32] | iterations: net 6 [+1,+12] | weight: net 10 [+4,+17] | union: net 24 [+12,+36] | LG-weight [-2,+23] | LG-iter [+2,+27] | union-LG [-2,+10]
+stop_nconv 50 2x library gap: net 21 [+10,+33] | iterations: net 2 [+0,+5] | weight: net 4 [-1,+10] | union: net 20 [+9,+31] | LG-weight [+5,+29] | LG-iter [+7,+31] | union-LG [-3,+0]
+stop_nconv 50 1% library gap: net 23 [+11,+36] | iterations: net 7 [+2,+13] | weight: net 10 [+2,+18] | union: net 28 [+15,+41] | LG-weight [+0,+26] | LG-iter [+2,+30] | union-LG [-1,+12]
