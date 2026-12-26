@@ -1,0 +1,13 @@
+{
+  "title": "Code and data for \"Offline Logical-Route Libraries for Microsecond Confidence Scoring in Quantum LDPC Decoding\"",
+  "description": "Code, route libraries, circuits, evaluation results and decoded shots for the paper. See README.md.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "v1.0",
+  "creators": [
+    {"name": "Ma, Rui", "affiliation": "Ritsumeikan University"},
+    {"name": "Tomiyama, Hiroyuki", "affiliation": "Ritsumeikan University"}
+  ],
+  "keywords": ["quantum error correction", "quantum LDPC codes", "decoding", "decoder confidence", "post-selection"]
+}
