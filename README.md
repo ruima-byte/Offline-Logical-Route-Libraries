@@ -3,6 +3,8 @@
 Code, route libraries, circuits and evaluation results for the paper
 "Offline Logical-Route Libraries for Microsecond Confidence Scoring in Quantum LDPC Decoding".
 
+Archived version: https://doi.org/10.5281/zenodo.25648865
+
 ## Quick start
 
     pip install -r requirements.txt
@@ -18,7 +20,7 @@ A small gap means a suspicious output; a negative gap proves that a lighter solu
 
 ## Reproducing the paper
 
-First download `library-gap-shots.tar.gz` from the Releases page of this repository and unpack it in this directory:
+First download `library-gap-shots.tar.gz` from the Releases page of the [GitHub repository](https://github.com/ruima-byte/Offline-Logical-Route-Libraries) or from the Zenodo record above and unpack it in this directory:
 
     tar xzf library-gap-shots.tar.gz
 
